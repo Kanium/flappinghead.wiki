@@ -1,3 +1,5 @@
 Welcome to the flappinghead wiki!
 
-As I implement them, and get around to it, I plan to add more detailed explanations of the various features of the program. 
+So far we only have 2 Main areas of Documentation.
+
+[Audio Settings](https://github.com/Kanium/flappinghead/wiki/Audio-Settings) and [Configuration](https://github.com/Kanium/flappinghead/wiki/Configuration)
