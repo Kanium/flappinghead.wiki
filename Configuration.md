@@ -15,7 +15,7 @@ These are the default values the program will have when you start it up. It's re
 The key bindings must always be put into quotation marks, and must be listed in the Love2D [Key Constants](https://love2d.org/wiki/KeyConstant)
 
 #### Face Extras
-To add additional levels of each emotion you must enable them here as well as filling out the appropriate images in the "Custom" folder.
+To add additional levels of each emotion you must add an image in the "Custom" folder with the same name listed here.
 
 #### Props
 Props are in their own folder under Custom. They have no naming convention, and you're not limited in any way as to how many you'd like in here. Just make sure to toggle them on with the hotkey and enable them here.
